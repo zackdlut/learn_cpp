@@ -1,0 +1,47 @@
+[
+  {
+    "directory": "/home/zackzh/workspace/learn_cpp/cpp20",
+    "arguments": ["/usr/bin/g++", "-std=c++20", "-Wall", "-c", "ranges_test.cpp"],
+    "file": "/home/zackzh/workspace/learn_cpp/cpp20/ranges_test.cpp"
+  },
+  {
+    "directory": "/home/zackzh/workspace/learn_cpp/cpp20",
+    "arguments": ["/usr/bin/g++", "-std=c++20", "-Wall", "-c", "concept_test.cpp"],
+    "file": "/home/zackzh/workspace/learn_cpp/cpp20/concept_test.cpp"
+  },
+  {
+    "directory": "/home/zackzh/workspace/learn_cpp/cpp17",
+    "arguments": ["/usr/bin/g++", "-std=c++17", "-Wall", "-c", "filesystem.cpp"],
+    "file": "/home/zackzh/workspace/learn_cpp/cpp17/filesystem.cpp"
+  },
+  {
+    "directory": "/home/zackzh/workspace/learn_cpp/cpp17",
+    "arguments": ["/usr/bin/g++", "-std=c++17", "-Wall", "-c", "filesystem_regressive_iterator.cpp"],
+    "file": "/home/zackzh/workspace/learn_cpp/cpp17/filesystem_regressive_iterator.cpp"
+  },
+  {
+    "directory": "/home/zackzh/workspace/learn_cpp/cpp17",
+    "arguments": ["/usr/bin/g++", "-std=c++17", "-Wall", "-c", "filesystem_iterator.cpp"],
+    "file": "/home/zackzh/workspace/learn_cpp/cpp17/filesystem_iterator.cpp"
+  },
+  {
+    "directory": "/home/zackzh/workspace/learn_cpp/cpp17",
+    "arguments": ["/usr/bin/g++", "-std=c++17", "-Wall", "-c", "filesystem_query.cpp"],
+    "file": "/home/zackzh/workspace/learn_cpp/cpp17/filesystem_query.cpp"
+  },
+  {
+    "directory": "/home/zackzh/workspace/learn_cpp/cpp11",
+    "arguments": ["/usr/bin/g++", "-std=c++11", "-Wall", "-c", "constexpr.cpp"],
+    "file": "/home/zackzh/workspace/learn_cpp/cpp11/constexpr.cpp"
+  },
+  {
+    "directory": "/home/zackzh/workspace/learn_cpp/cpp11",
+    "arguments": ["/usr/bin/g++", "-std=c++11", "-Wall", "-c", "nullptr.cpp"],
+    "file": "/home/zackzh/workspace/learn_cpp/cpp11/nullptr.cpp"
+  },
+  {
+    "directory": "/home/zackzh/workspace/learn_cpp/cpp11",
+    "arguments": ["/usr/bin/g++", "-std=c++11", "-Wall", "-c", "test.cpp"],
+    "file": "/home/zackzh/workspace/learn_cpp/cpp11/test.cpp"
+  }
+]

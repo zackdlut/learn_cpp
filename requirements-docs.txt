@@ -1,0 +1,6 @@
+# 文档站点依赖：pip install -r requirements-docs.txt
+# 国内网络从官方源拉 jieba(19MB) 容易超时，可加镜像：
+#   pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requirements-docs.txt
+mkdocs-material>=9.5
+# 中文全文搜索的分词依赖，缺少时搜索只能按整段匹配
+jieba>=0.42

@@ -1,0 +1,117 @@
+site_name: C++ 学习笔记
+site_description: C++11 / C++17 / C++20 特性教程与可运行示例
+site_author: zackzh
+
+# 部署到 GitHub Pages 后改成 https://<用户名>.github.io/<仓库名>/
+# site_url: https://zackzh.github.io/learn_cpp/
+
+# 有 GitHub 远端后取消注释，右上角会出现仓库入口，页面右上角出现「编辑此页」
+# repo_url: https://github.com/zackzh/learn_cpp
+# repo_name: zackzh/learn_cpp
+# edit_uri: edit/main/docs/
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: zh
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到浅色模式
+  font:
+    text: Noto Sans SC
+    code: JetBrains Mono
+  features:
+    - navigation.instant       # 站内跳转不整页刷新
+    - navigation.instant.progress
+    - navigation.tracking      # 滚动时地址栏跟随锚点
+    - navigation.tabs          # 顶部一级分类标签
+    - navigation.top           # 回到顶部按钮
+    - navigation.footer        # 底部上一篇/下一篇
+    - toc.follow               # 右侧目录跟随滚动
+    - search.highlight
+    - search.suggest
+    - search.share
+    - content.code.copy        # 代码块一键复制
+    - content.tabs.link
+    - content.tooltips
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  # 用 GitHub 风格的锚点算法，保证文档里手写的 `## 目录` 链接（如 #1-概述）继续可用
+  - toc:
+      permalink: true
+      toc_depth: 4
+      slugify: !!python/object/apply:pymdownx.slugs.slugify {kwds: {case: lower}}
+  - pymdownx.betterem
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+# 教程里链接了 docs/ 之外的示例代码（如 ../cpp20/literal_test.cpp），
+# 只告警不报错，避免构建中断
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+nav:
+  - 首页: index.md
+  - C++11:
+      - 总览: cpp11/cpp11_overview.md
+      - 类型推导与语法简化: cpp11/cpp11_type_deduction_tutorial.md
+      - 统一初始化与类特性: cpp11/cpp11_init_and_class_tutorial.md
+      - 移动语义与右值引用: cpp11/cpp11_move_semantics_tutorial.md
+      - 编译期计算与变参模板: cpp11/cpp11_constexpr_template_tutorial.md
+      - 内存模型与并发: cpp11/cpp11_concurrency_tutorial.md
+      - 标准库新设施: cpp11/cpp11_stdlib_tutorial.md
+  - 专题:
+      - Lambda 表达式: misc/lambda_tutorial.md
+      - 用户自定义字面量: misc/user_defined_literals_tutorial.md
+      - 内存对齐 alignof/alignas: misc/alignof_alignas_tutorial.md

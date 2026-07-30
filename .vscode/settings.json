@@ -1,0 +1,23 @@
+{
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/compile_commands.json",
+    "C_Cpp.default.cppStandard": "c++20",
+    "C_Cpp.default.compilerPath": "/usr/bin/g++",
+    "C_Cpp.default.intelliSenseMode": "linux-gcc-x64",
+    "C_Cpp.errorSquiggles": "enabled",
+    "clangd.enable": true,
+    "clangd.arguments": [
+        "--compile-commands-dir=${workspaceFolder}",
+        "--query-driver=/usr/bin/g++",
+        "--background-index"
+    ],
+    "c-cpp-compile-run.cpp-flags": "-Wall -Wextra -g3 -std=c++20",
+    "C_Cpp.formatting": "clangFormat",
+    "C_Cpp.clang_format_style": "file",
+    "C_Cpp.clang_format_fallbackStyle": "{ BasedOnStyle: LLVM, BreakBeforeBraces: Allman, IndentWidth: 4 }",
+    "[cpp]": {
+        "editor.defaultFormatter": "anysphere.cpptools"
+    },
+    "[c]": {
+        "editor.defaultFormatter": "anysphere.cpptools"
+    }
+}
