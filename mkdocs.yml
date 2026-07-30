@@ -2,13 +2,11 @@ site_name: C++ 学习笔记
 site_description: C++11 / C++17 / C++20 特性教程与可运行示例
 site_author: zackzh
 
-# 部署到 GitHub Pages 后改成 https://<用户名>.github.io/<仓库名>/
-# site_url: https://zackzh.github.io/learn_cpp/
+site_url: https://zackdlut.github.io/learn_cpp/
 
-# 有 GitHub 远端后取消注释，右上角会出现仓库入口，页面右上角出现「编辑此页」
-# repo_url: https://github.com/zackzh/learn_cpp
-# repo_name: zackzh/learn_cpp
-# edit_uri: edit/main/docs/
+repo_url: https://github.com/zackdlut/learn_cpp
+repo_name: zackdlut/learn_cpp
+edit_uri: edit/main/docs/
 
 docs_dir: docs
 site_dir: site
@@ -46,6 +44,7 @@ theme:
     - search.suggest
     - search.share
     - content.code.copy        # 代码块一键复制
+    - content.action.edit      # 每页右上角「编辑此页」，依赖 edit_uri
     - content.tabs.link
     - content.tooltips
   icon:
