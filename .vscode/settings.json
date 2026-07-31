@@ -15,7 +15,7 @@
     "C_Cpp.clang_format_style": "file",
     "C_Cpp.clang_format_fallbackStyle": "{ BasedOnStyle: LLVM, BreakBeforeBraces: Allman, IndentWidth: 4 }",
     "[cpp]": {
-        "editor.defaultFormatter": "anysphere.cpptools"
+        "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd"
     },
     "[c]": {
         "editor.defaultFormatter": "anysphere.cpptools"

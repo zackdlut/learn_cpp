@@ -110,6 +110,12 @@ nav:
       - 编译期计算与变参模板: cpp11/cpp11_constexpr_template_tutorial.md
       - 内存模型与并发: cpp11/cpp11_concurrency_tutorial.md
       - 标准库新设施: cpp11/cpp11_stdlib_tutorial.md
+  - C++14:
+      - 总览: cpp14/cpp14_overview.md
+      - 泛型 lambda 与类型推导: cpp14/cpp14_lambda_and_deduction_tutorial.md
+      - 放松的 constexpr 与变量模板: cpp14/cpp14_constexpr_and_variable_template_tutorial.md
+      - 字面量与聚合初始化: cpp14/cpp14_literals_and_init_tutorial.md
+      - 标准库新特性: cpp14/cpp14_stdlib_tutorial.md
   - 专题:
       - Lambda 表达式: misc/lambda_tutorial.md
       - 用户自定义字面量: misc/user_defined_literals_tutorial.md

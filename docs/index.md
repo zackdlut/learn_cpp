@@ -20,6 +20,19 @@
 | [内存模型与并发](cpp11/cpp11_concurrency_tutorial.md) | 内存模型、`atomic`、`memory_order`、`thread`、`future`/`promise` |
 | [标准库新设施](cpp11/cpp11_stdlib_tutorial.md) | 智能指针、新容器、`emplace`、`tuple`、`chrono`、`random`、`regex` |
 
+## C++14 系列
+
+C++14 是个 minor 版本，主要在给 C++11 打补丁——把「明明能做到却漏了」的地方补齐。
+特性只有 16 条，从 [总览](cpp14/cpp14_overview.md) 进入，四篇专题没有先后依赖，可以按需跳读。
+
+| 文档 | 覆盖内容 |
+|------|---------|
+| [总览](cpp14/cpp14_overview.md) | 全特性索引、C++11 迁移替换清单、学习路径 |
+| [泛型 lambda 与类型推导](cpp14/cpp14_lambda_and_deduction_tutorial.md) | 泛型 lambda、初始化捕获（移动捕获）、函数返回类型推导、`decltype(auto)` |
+| [放松的 constexpr 与变量模板](cpp14/cpp14_constexpr_and_variable_template_tutorial.md) | `constexpr` 里的循环与分支、编译期查找表、变量模板与自制 `_v` |
+| [字面量与聚合初始化](cpp14/cpp14_literals_and_init_tutorial.md) | `0b` 字面量、数字分位符 `'`、聚合类 NSDMI、`"x"s` / `250ms`、`[[deprecated]]` |
+| [标准库新特性](cpp14/cpp14_stdlib_tutorial.md) | `make_unique`、`_t` 别名、异构查找、`get<T>`、`shared_timed_mutex`、`integer_sequence` |
+
 ## 专题
 
 不局限于某个标准版本、值得单独展开的话题。
@@ -41,11 +54,15 @@
 # 以并发示例为例，注意 -pthread
 g++ -std=c++11 -Wall -Wextra -pthread \
     docs/cpp11/cpp11_concurrency_demo.cpp -o /tmp/demo && /tmp/demo
+
+# C++14 示例改用 -std=c++14
+g++ -std=c++14 -Wall -Wextra -pthread \
+    docs/cpp14/cpp14_stdlib_demo.cpp -o /tmp/demo && /tmp/demo
 ```
 
 !!! tip "关于标准版本"
-    C++11 系列的示例严格只用 C++11 设施，所以用 `-std=c++11` 编译能验证
-    「这个特性确实是 C++11 就有的」。专题文档里若用到更新的标准，文中会标注。
+    每个系列的示例都严格只用该版本的设施，所以用对应的 `-std=` 编译能验证
+    「这个特性确实是那个版本就有的」。专题文档里若用到更新的标准，文中会标注。
 
 ## 本地预览这个站点
 
