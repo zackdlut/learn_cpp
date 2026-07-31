@@ -1,5 +1,5 @@
 site_name: C++ 学习笔记
-site_description: C++11 / C++14 / C++17 特性教程与可运行示例
+site_description: C++11 / C++14 / C++17 / C++20 特性教程与可运行示例
 site_author: zackzh
 
 site_url: https://zackdlut.github.io/learn_cpp/
@@ -124,6 +124,15 @@ nav:
       - 词汇类型: cpp17/cpp17_vocabulary_types_tutorial.md
       - 文件系统: cpp17/cpp17_filesystem_tutorial.md
       - 标准库其他新特性: cpp17/cpp17_stdlib_tutorial.md
+  - C++20:
+      - 总览: cpp20/cpp20_overview.md
+      - 概念 Concepts: cpp20/cpp20_concepts_tutorial.md
+      - 范围 Ranges: cpp20/cpp20_ranges_tutorial.md
+      - 协程 Coroutines: cpp20/cpp20_coroutines_tutorial.md
+      - 模块 Modules: cpp20/cpp20_modules_tutorial.md
+      - 核心语言特性: cpp20/cpp20_core_language_tutorial.md
+      - format 与日历时区: cpp20/cpp20_format_chrono_tutorial.md
+      - 标准库其他新特性: cpp20/cpp20_stdlib_tutorial.md
   - 专题:
       - Lambda 表达式: misc/lambda_tutorial.md
       - 用户自定义字面量: misc/user_defined_literals_tutorial.md

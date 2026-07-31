@@ -583,5 +583,5 @@ g++ -std=c++20 ...   # consteval、char8_t、字符串类型模板参数
 
 ## 参考
 
-- 本仓库示例：[`udl_demo.cpp`](./udl_demo.cpp)、[`../cpp20/literal_test.cpp`](../cpp20/literal_test.cpp)
+- 本仓库示例：[`udl_demo.cpp`](./udl_demo.cpp)、[`cpp20/literal_test.cpp`](https://github.com/zackdlut/learn_cpp/blob/main/cpp20/literal_test.cpp)
 - cppreference：[User-defined literals](https://en.cppreference.com/w/cpp/language/user_literal)

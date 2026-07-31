@@ -49,6 +49,27 @@ C++17 本来该是个 major 版本，但概念、模块、协程、范围库四�
 | [文件系统](cpp17/cpp17_filesystem_tutorial.md) | `path` 解析、状态查询、目录遍历、增删改、两套错误处理、三个实战场景 |
 | [标准库其他新特性](cpp17/cpp17_stdlib_tutorial.md) | 并行算法、`to_chars`/`from_chars`、`invoke`/`apply`、`pmr` 内存池、`scoped_lock`、数学特殊函数 |
 
+## C++20 系列
+
+C++20 是继 C++11 之后最大的一次改动。C++17 被砍掉的四大特性——**模块、概念、协程、范围**——
+在这一版全部落地。它们不是语法糖，而是分别改变了 C++ 的编译模型、模板写法、异步写法和算法写法。
+从 [总览](cpp20/cpp20_overview.md) 进入，里面有 Big Four 的定位说明和按投入产出比排序的学习路径。
+
+| 文档 | 覆盖内容 |
+|------|---------|
+| [总览](cpp20/cpp20_overview.md) | Big Four 定位、全特性索引、编译器支持表、破坏性改动、C++17 迁移清单、学习路径 |
+| [概念 Concepts](cpp20/cpp20_concepts_tutorial.md) | `requires` 表达式与子句、施加约束的四种写法、约束偏序、标准概念库、报错信息实测对比 |
+| [范围 Ranges](cpp20/cpp20_ranges_tutorial.md) | 范围算法与投影、视图与管道、惰性求值实测、`ref_view`/`owning_view`、悬垂保护、五个陷阱 |
+| [协程 Coroutines](cpp20/cpp20_coroutines_tutorial.md) | `promise_type` 回调时序、生命周期全程追踪、Generator、awaiter 协议、Task 与对称转移 |
+| [模块 Modules](cpp20/cpp20_modules_tutorial.md) | 四种翻译单元、`export` 与模块链接、全局模块片段、分区、头文件单元、GCC 13 实现成熟度实测 |
+| [核心语言特性](cpp20/cpp20_core_language_tutorial.md) | 指定初始化器、`<=>`、`constexpr` 扩展、`consteval`/`constinit`、三个新属性、`using enum`、lambda 变化 |
+| [format 与日历时区](cpp20/cpp20_format_chrono_tutorial.md) | 格式说明符、编译期格式串检查、自定义 `formatter`、日历类型与日期运算、时区换算 |
+| [标准库其他新特性](cpp20/cpp20_stdlib_tutorial.md) | `span`、`source_location`、`<bit>`、`<numbers>`、`jthread`/`stop_token`、`latch`/`barrier`/`semaphore`、`atomic_ref` |
+
+!!! warning "模块是 Big Four 里唯一还不能放心用的"
+    GCC 13.3 上实测踩到五个坑，其中三个会触发**编译器内部错误**。模块篇如实记录了这些问题
+    和绕行办法，但现阶段的建议是：了解原理、小范围试验，主力代码继续用 `#include`。
+
 ## 专题
 
 不局限于某个标准版本、值得单独展开的话题。
@@ -78,6 +99,13 @@ g++ -std=c++14 -Wall -Wextra -pthread \
 # C++17 示例改用 -std=c++17
 g++ -std=c++17 -Wall -Wextra -pthread \
     docs/cpp17/cpp17_stdlib_demo.cpp -o /tmp/demo && /tmp/demo
+
+# C++20 示例改用 -std=c++20（需要 g++ 13+，否则 <format> 不可用）
+g++ -std=c++20 -Wall -Wextra -pthread \
+    docs/cpp20/cpp20_stdlib_demo.cpp -o /tmp/demo && /tmp/demo
+
+# 模块示例是多文件的，用配套脚本编译
+bash docs/cpp20/modules_demo/build.sh
 ```
 
 !!! note "C++17 并行算法需要 TBB"
