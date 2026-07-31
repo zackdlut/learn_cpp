@@ -33,6 +33,22 @@ C++14 是个 minor 版本，主要在给 C++11 打补丁——把「明明能做
 | [字面量与聚合初始化](cpp14/cpp14_literals_and_init_tutorial.md) | `0b` 字面量、数字分位符 `'`、聚合类 NSDMI、`"x"s` / `250ms`、`[[deprecated]]` |
 | [标准库新特性](cpp14/cpp14_stdlib_tutorial.md) | `make_unique`、`_t` 别名、异构查找、`get<T>`、`shared_timed_mutex`、`integer_sequence` |
 
+## C++17 系列
+
+C++17 本来该是个 major 版本，但概念、模块、协程、范围库四大特性全被推迟到了 C++20。
+即便如此，剩下的东西依然显著改变了日常写法：`if constexpr` 干掉了大半模板元编程样板，
+`optional` / `variant` / `string_view` 重塑了函数签名的写法。从 [总览](cpp17/cpp17_overview.md) 进入。
+
+| 文档 | 覆盖内容 |
+|------|---------|
+| [总览](cpp17/cpp17_overview.md) | 全特性索引、破坏性改动、C++14 迁移清单、学习路径 |
+| [语法简化](cpp17/cpp17_syntax_tutorial.md) | 结构化绑定、带初始值的 `if`/`switch`、`inline` 变量、`[[nodiscard]]` 等三个属性、嵌套命名空间 |
+| [模板与编译期编程](cpp17/cpp17_template_tutorial.md) | 折叠表达式、`template <auto>`、CTAD 与推导指引、`if constexpr`、`constexpr` lambda、`[*this]` 捕获 |
+| [核心语义变化](cpp17/cpp17_core_semantics_tutorial.md) | 保证拷贝省略、严格求值顺序、超对齐 `new`、`std::byte`、enum 底层类型初始化、十六进制浮点字面量 |
+| [词汇类型](cpp17/cpp17_vocabulary_types_tutorial.md) | `string_view`、`optional`、`variant` + `visit`、`any`，含堆分配实测对比 |
+| [文件系统](cpp17/cpp17_filesystem_tutorial.md) | `path` 解析、状态查询、目录遍历、增删改、两套错误处理、三个实战场景 |
+| [标准库其他新特性](cpp17/cpp17_stdlib_tutorial.md) | 并行算法、`to_chars`/`from_chars`、`invoke`/`apply`、`pmr` 内存池、`scoped_lock`、数学特殊函数 |
+
 ## 专题
 
 不局限于某个标准版本、值得单独展开的话题。
@@ -58,7 +74,16 @@ g++ -std=c++11 -Wall -Wextra -pthread \
 # C++14 示例改用 -std=c++14
 g++ -std=c++14 -Wall -Wextra -pthread \
     docs/cpp14/cpp14_stdlib_demo.cpp -o /tmp/demo && /tmp/demo
+
+# C++17 示例改用 -std=c++17
+g++ -std=c++17 -Wall -Wextra -pthread \
+    docs/cpp17/cpp17_stdlib_demo.cpp -o /tmp/demo && /tmp/demo
 ```
+
+!!! note "C++17 并行算法需要 TBB"
+    libstdc++ 的并行算法后端是 Intel TBB。没装 TBB 时 `std::execution::par`
+    会**静默退化为串行**——代码照常编译运行、结果正确，但不会加速。
+    要真正并行：`sudo apt install libtbb-dev`，编译时加 `-ltbb`。
 
 !!! tip "关于标准版本"
     每个系列的示例都严格只用该版本的设施，所以用对应的 `-std=` 编译能验证
