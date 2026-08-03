@@ -14,21 +14,44 @@ site_dir: site
 theme:
   name: material
   language: zh
+  # primary/accent 不用 Material 内置色，配色全部由 docs/stylesheets/extra.css
+  # 里的 CSS 变量接管。四套：暖纸（暖灰 + 铜）、石墨（深色 + 琥珀）、
+  # 晒图纸（冷蓝 + 青绿）、文档蓝（Read the Docs 同色系）。
+  # 后两套仍是 scheme=default，靠 primary 区分，这样 Material 自带的浅色默认值
+  # 都还在，只覆盖需要换掉的令牌。
+  #
+  # 顺序即开关的循环顺序，深色排第二位，保证最常用的浅↔深只需点一次。
+  # 「晒图纸」「文档蓝」没有对应的系统偏好，用一个现代浏览器不再上报的媒体查询
+  # 占位，于是永远不会被自动选中——Material 是按 palette 顺序取第一个匹配项的。
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-night
         name: 切换到深色模式
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: indigo
-      accent: indigo
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/palette-swatch-outline
+        name: 切换到冷调晒图纸
+    - media: "(prefers-color-scheme: no-preference)"
+      scheme: default
+      primary: blueprint
+      accent: blueprint
+      toggle:
+        icon: material/book-open-page-variant-outline
+        name: 切换到 Read the Docs 配色
+    - media: "(prefers-color-scheme: no-preference)"
+      scheme: default
+      primary: readthedocs
+      accent: readthedocs
       toggle:
         icon: material/weather-sunny
-        name: 切换到浅色模式
+        name: 切换到暖调浅色
   font:
     text: Noto Sans SC
     code: JetBrains Mono
@@ -37,6 +60,7 @@ theme:
     - navigation.instant.progress
     - navigation.tracking      # 滚动时地址栏跟随锚点
     - navigation.tabs          # 顶部一级分类标签
+    - navigation.tabs.sticky   # 标签栏滚动时保持可见
     - navigation.top           # 回到顶部按钮
     - navigation.footer        # 底部上一篇/下一篇
     - toc.follow               # 右侧目录跟随滚动
@@ -44,11 +68,28 @@ theme:
     - search.suggest
     - search.share
     - content.code.copy        # 代码块一键复制
+    - content.code.select      # 代码块可按行选择
     - content.action.edit      # 每页右上角「编辑此页」，依赖 edit_uri
     - content.tabs.link
     - content.tooltips
   icon:
     repo: fontawesome/brands/github
+
+extra_css:
+  # 标题衬线 Fraunces / Noto Serif SC，正文拉丁字面 IBM Plex Sans
+  - https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..800&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Serif+SC:wght@700&display=swap
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/extra.js
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/zackdlut/learn_cpp
+      name: 仓库源码与可运行示例
+
+copyright: 内容与实测数据均在 g++ 13.3 / Linux 上验证 · CC BY 4.0
 
 plugins:
   - search:
@@ -99,6 +140,12 @@ validation:
   absolute_links: warn
   unrecognized_links: warn
   anchors: warn
+
+# 模块示例编译后会在 docs/ 里留下 gcm.cache，被 mkdocs serve 当静态文件拷贝时
+# 常因文件正在写入而中断构建，直接排除
+exclude_docs: |
+  **/gcm.cache/
+  _tmp*
 
 nav:
   - 首页: index.md

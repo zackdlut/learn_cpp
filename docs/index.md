@@ -1,9 +1,68 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<div class="bp-hero" markdown>
+
+<p class="bp-hero__kicker">C++11 → C++20 · 实测驱动的特性笔记</p>
+
 # C++ 学习笔记
 
-这里是 `learn_cpp` 仓库的文档站点。每篇教程都配一个**可独立编译运行**的示例文件，
-文档讲原理，示例验证行为——遇到「这个语义到底怎么回事」的时候，改一行代码跑一遍最快。
+<p class="bp-hero__lede">
+每篇教程都配一个<strong>可独立编译运行</strong>的示例文件：文档讲原理，示例验证行为。
+遇到「这个语义到底怎么回事」的时候，改一行代码跑一遍最快。
+</p>
 
----
+<ul class="bp-hero__meta">
+  <li><strong>30</strong> 篇教程</li>
+  <li><strong>26</strong> 个单文件示例</li>
+  <li><strong>4</strong> 个标准版本</li>
+  <li><strong>g++ 13.3</strong> 实测零警告</li>
+</ul>
+
+</div>
+
+<div class="bp-cards grid cards" markdown>
+
+-   **现代 C++ 的起点**
+
+    ---
+
+    `auto`、右值引用、智能指针、内存模型——C++98 到 C++11 是一次语言层面的换代，
+    后面三个版本都在这套基础上叠加。
+
+    [7 篇 · 进入总览 →](cpp11/cpp11_overview.md)
+
+-   **给 C++11 打补丁**
+
+    ---
+
+    16 条特性，主要补齐「明明能做到却漏了」的地方：泛型 lambda、放松的
+    `constexpr`、`make_unique`。
+
+    [5 篇 · 进入总览 →](cpp14/cpp14_overview.md)
+
+-   **重塑函数签名**
+
+    ---
+
+    `if constexpr` 干掉大半模板元编程样板，`optional` / `variant` / `string_view`
+    改变了参数和返回值的写法。
+
+    [7 篇 · 进入总览 →](cpp17/cpp17_overview.md)
+
+-   **The Big Four 落地**
+
+    ---
+
+    模块、概念、协程、范围一次到齐，分别改变了编译模型、模板写法、异步写法和
+    算法写法。
+
+    [8 篇 · 进入总览 →](cpp20/cpp20_overview.md)
+
+</div>
 
 ## C++11 系列
 
@@ -79,8 +138,6 @@ C++20 是继 C++11 之后最大的一次改动。C++17 被砍掉的四大特性�
 | [Lambda 表达式](misc/lambda_tutorial.md) | 闭包类原理、捕获语义、泛型 lambda、工程套路 |
 | [用户自定义字面量](misc/user_defined_literals_tutorial.md) | UDL 的两种形式、`chrono` 字面量、编译期字符串处理 |
 | [内存对齐 alignof / alignas](misc/alignof_alignas_tutorial.md) | 对齐要求、结构体填充、缓存行伪共享 |
-
----
 
 ## 运行配套示例
 
