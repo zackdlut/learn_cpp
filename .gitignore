@@ -4,4 +4,4 @@
 docs/**/*.cpp.md
 .cache/
 output
-.screenshots
+.screenshots__pycache__/

@@ -780,6 +780,28 @@ body {
   overflow: hidden;
 }
 
+/* 整文件源码页：避免超大高亮 DOM 在 Edge 里画出空框 */
+.md-typeset .cpp-source-view {
+  overflow: auto;
+  max-height: none;
+}
+
+.md-typeset .cpp-source-view > pre {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  overflow: auto;
+}
+
+.md-typeset .cpp-source-view > pre > code {
+  display: block;
+  color: var(--md-code-fg-color);
+  background: transparent;
+  white-space: pre;
+  tab-size: 4;
+  min-height: 4rem;
+}
+
 .md-typeset .highlight > pre,
 .md-typeset .highlighttable > pre,
 .md-typeset .highlight pre > code {
