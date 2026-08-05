@@ -70,7 +70,7 @@ C++14 的兼容性极好，但有几处值得知道：
 | `auto x{1}` 的推导（N3922） | 从 `initializer_list<int>` 改成 `int` | 这是缺陷修复，GCC/Clang **回溯应用到 `-std=c++11`**。别写 `auto x{...}`，想要单值写 `auto x = 1` |
 | `std::random_shuffle` 弃用 | 随机源实现定义、不可复现、非线程安全 | 换 `std::shuffle` + `<random>` 引擎 |
 
-第三条最容易踩。配套示例 [`cpp14_stdlib_demo.cpp`](./cpp14_stdlib_demo.cpp.html) 里替换全局 `operator new`/`delete` 做分配计数，就必须把 `operator delete(void*, std::size_t)` 一起定义。
+第三条最容易踩。配套示例 [`cpp14_stdlib_demo.cpp`](./cpp14_stdlib_demo.cpp/) 里替换全局 `operator new`/`delete` 做分配计数，就必须把 `operator delete(void*, std::size_t)` 一起定义。
 
 ---
 

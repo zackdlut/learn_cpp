@@ -1,74 +1,56 @@
-"""MkDocs hook: wrap deployed .cpp assets in UTF-8 HTML pages.
+"""MkDocs hook: generate companion pages for .cpp demo sources.
 
-GitHub Pages serves .cpp as text/x-c without charset=utf-8, so browsers on
-Chinese Windows often guess GBK and mojibake UTF-8 comments. HTML responses
-include charset=utf-8 in Content-Type.
+Static .cpp files are served without charset=utf-8 on GitHub Pages, and
+navigation.instant cannot load standalone .cpp/.cpp.html assets (404 in SPA).
+Companion Markdown pages render the source with UTF-8 and theme code blocks.
 """
 
 from __future__ import annotations
 
-import html
 from pathlib import Path
 
 
-def on_post_build(config, **kwargs) -> None:
-    site_dir = Path(config["site_dir"])
-    for cpp_path in site_dir.rglob("*.cpp"):
-        if cpp_path.name.endswith(".cpp.html"):
+def _is_demo_cpp(path: Path) -> bool:
+    parts = path.parts
+    return path.suffix == ".cpp" and "gcm.cache" not in parts
+
+
+def on_pre_build(config, **kwargs) -> None:
+    docs_dir = Path(config["docs_dir"])
+    repo_url = (config.get("repo_url") or "").rstrip("/")
+    repo_branch = "main"
+    expected: set[Path] = set()
+
+    for cpp_path in docs_dir.rglob("*.cpp"):
+        if not _is_demo_cpp(cpp_path):
             continue
 
-        source = cpp_path.read_text(encoding="utf-8")
-        depth = len(cpp_path.relative_to(site_dir).parts) - 1
-        home_href = "../" * depth if depth else "./"
+        rel = cpp_path.relative_to(docs_dir).as_posix()
+        md_path = cpp_path.with_name(f"{cpp_path.name}.md")
+        expected.add(md_path)
 
-        viewer_path = cpp_path.with_name(f"{cpp_path.name}.html")
-        title = html.escape(cpp_path.name)
-        body = html.escape(source)
+        download_url = (
+            f"{repo_url}/blob/{repo_branch}/docs/{rel}"
+            if repo_url
+            else cpp_path.name
+        )
 
-        viewer_path.write_text(
-            f"""<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{title}</title>
-  <style>
-    :root {{ color-scheme: light dark; }}
-    body {{
-      margin: 0;
-      font-family: "JetBrains Mono", ui-monospace, "Cascadia Code", monospace;
-      font-size: 0.875rem;
-      line-height: 1.55;
-    }}
-    header {{
-      padding: 0.75rem 1rem;
-      border-bottom: 1px solid #d0d7de;
-      font-family: system-ui, sans-serif;
-      font-size: 0.9rem;
-    }}
-    header a {{ color: #0969da; text-decoration: none; }}
-    header a:hover {{ text-decoration: underline; }}
-    pre {{
-      margin: 0;
-      padding: 1rem;
-      overflow: auto;
-      tab-size: 4;
-    }}
-    @media (prefers-color-scheme: dark) {{
-      body {{ background: #0d1117; color: #e6edf3; }}
-      header {{ border-color: #30363d; }}
-      header a {{ color: #58a6ff; }}
-    }}
-  </style>
-</head>
-<body>
-  <header>
-    <a href="{home_href}">返回站点首页</a>
-    · <a href="{title}">下载原始 .cpp</a>
-  </header>
-  <pre><code>{body}</code></pre>
-</body>
-</html>
+        md_path.write_text(
+            f"""---
+title: {cpp_path.name}
+---
+
+# {cpp_path.name}
+
+[在 GitHub 查看原始 `.cpp`]({download_url}){{: target=_blank rel=noopener }}
+
+```cpp
+--8<-- "{rel}"
+```
 """,
             encoding="utf-8",
         )
+
+    for md_path in docs_dir.rglob("*.cpp.md"):
+        if md_path not in expected:
+            md_path.unlink(missing_ok=True)

@@ -1,7 +1,7 @@
 # C++11 统一初始化与类特性
 
 > 从「一个 `{}` 到底触发了什么」讲起，覆盖初始化列表、类特性增强的原理、示例与踩坑清单。
-> 配套代码：[`cpp11_init_and_class_demo.cpp`](./cpp11_init_and_class_demo.cpp.html)（已用 `g++ 13.3 -std=c++11 -Wall -Wextra` 验证通过，零警告）
+> 配套代码：[`cpp11_init_and_class_demo.cpp`](./cpp11_init_and_class_demo.cpp/)（已用 `g++ 13.3 -std=c++11 -Wall -Wextra` 验证通过，零警告）
 
 ## 目录
 
@@ -1546,7 +1546,7 @@ T byte_swap16(T v)
 
 ## 10. 代码示例
 
-配套文件 [`cpp11_init_and_class_demo.cpp`](./cpp11_init_and_class_demo.cpp.html) 有 10 组可运行示例：
+配套文件 [`cpp11_init_and_class_demo.cpp`](./cpp11_init_and_class_demo.cpp/) 有 10 组可运行示例：
 
 ```bash
 g++ -std=c++11 -Wall -Wextra cpp11_init_and_class_demo.cpp -o /tmp/cpp11_init_and_class_demo
@@ -1642,7 +1642,7 @@ g++ -Wdeprecated-copy ...                  # GCC 9+，抓「声明了析构还�
 
 ## 参考
 
-- 本仓库示例：[`cpp11_init_and_class_demo.cpp`](./cpp11_init_and_class_demo.cpp.html)
+- 本仓库示例：[`cpp11_init_and_class_demo.cpp`](./cpp11_init_and_class_demo.cpp/)
 - 系列总览：[`cpp11_overview.md`](./cpp11_overview.md)
 - 相关教程：[类型推导 auto / decltype](./cpp11_type_deduction_tutorial.md) · [移动语义与五法则](./cpp11_move_semantics_tutorial.md) · [constexpr 与模板元编程](./cpp11_constexpr_template_tutorial.md) · [并发](./cpp11_concurrency_tutorial.md) · [标准库增强](./cpp11_stdlib_tutorial.md)
 - 其他专题：[Lambda 表达式](../misc/lambda_tutorial.md) · [用户自定义字面量](../misc/user_defined_literals_tutorial.md) · [内存对齐 alignof / alignas](../misc/alignof_alignas_tutorial.md)

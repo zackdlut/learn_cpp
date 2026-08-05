@@ -1,7 +1,7 @@
 # C++20 概念（Concepts）：给模板参数写上类型契约
 
 > 概念是 "The Big Four" 里**最容易上手、收益最快**的一个。它不改变程序的运行行为，改变的是两件事：模板的**报错信息**从几百行的模板展开变成一句"不满足哪个约束"，以及模板的**重载决议**第一次有了"谁更特化"的正式规则。
-> 配套代码：[`cpp20_concepts_demo.cpp`](./cpp20_concepts_demo.cpp.html)（已用 `g++ 13.3 -std=c++20 -Wall -Wextra` 验证通过，零警告）
+> 配套代码：[`cpp20_concepts_demo.cpp`](./cpp20_concepts_demo.cpp/)（已用 `g++ 13.3 -std=c++20 -Wall -Wextra` 验证通过，零警告）
 
 ## 目录
 
@@ -438,7 +438,7 @@ class Pool {
 
 ## 9. 代码示例
 
-完整可运行代码见 [`cpp20_concepts_demo.cpp`](./cpp20_concepts_demo.cpp.html)：
+完整可运行代码见 [`cpp20_concepts_demo.cpp`](./cpp20_concepts_demo.cpp/)：
 
 ```bash
 g++ -std=c++20 -Wall -Wextra cpp20_concepts_demo.cpp -o demo && ./demo

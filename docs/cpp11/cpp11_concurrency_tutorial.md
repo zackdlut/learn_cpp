@@ -1,7 +1,7 @@
 # C++11 内存模型与并发
 
 > 从「内存模型为什么是并发的基础」讲起，覆盖 atomic、thread、mutex、future 的原理、示例与踩坑清单。
-> 配套代码：[`cpp11_concurrency_demo.cpp`](./cpp11_concurrency_demo.cpp.html)（已用 `g++ 13.3 -std=c++11 -Wall -Wextra -pthread` 验证通过，零警告）
+> 配套代码：[`cpp11_concurrency_demo.cpp`](./cpp11_concurrency_demo.cpp/)（已用 `g++ 13.3 -std=c++11 -Wall -Wextra -pthread` 验证通过，零警告）
 
 ## 目录
 
@@ -1784,7 +1784,7 @@ catch (...)
 
 ## 6. 代码示例
 
-配套文件 [`cpp11_concurrency_demo.cpp`](./cpp11_concurrency_demo.cpp.html) 有 9 组可运行示例：
+配套文件 [`cpp11_concurrency_demo.cpp`](./cpp11_concurrency_demo.cpp/) 有 9 组可运行示例：
 
 ```bash
 g++ -std=c++11 -Wall -Wextra -pthread cpp11_concurrency_demo.cpp -o /tmp/cpp11_concurrency_demo
@@ -2198,7 +2198,7 @@ sudo sysctl -w vm.mmap_rnd_bits=28                        # WSL2/新内核上 TS
 
 ## 参考
 
-- 本仓库示例：[`cpp11_concurrency_demo.cpp`](./cpp11_concurrency_demo.cpp.html)
+- 本仓库示例：[`cpp11_concurrency_demo.cpp`](./cpp11_concurrency_demo.cpp/)
 - 相关教程：[C++11 总览](./cpp11_overview.md) · [类型推导 auto / decltype](./cpp11_type_deduction_tutorial.md) · [统一初始化与类特性](./cpp11_init_and_class_tutorial.md) · [移动语义](./cpp11_move_semantics_tutorial.md)（`thread` / `future` / `packaged_task` 都是 move-only） · [constexpr 与变参模板](./cpp11_constexpr_template_tutorial.md)（线程池任务的完美转发） · [标准库新设施](./cpp11_stdlib_tutorial.md)（智能指针、chrono） · [Lambda 表达式](../misc/lambda_tutorial.md)（线程函数的常见写法） · [内存对齐 alignof / alignas](../misc/alignof_alignas_tutorial.md)（伪共享与填充）
 - cppreference：[Memory model](https://en.cppreference.com/w/cpp/language/memory_model) · [`std::memory_order`](https://en.cppreference.com/w/cpp/atomic/memory_order) · [Thread support library](https://en.cppreference.com/w/cpp/thread)
 - 书：Anthony Williams《C++ Concurrency in Action, 2nd Edition》——中文版《C++ 并发编程实战》，第 5 章（内存模型）和第 7 章（无锁数据结构）是本文档许多结论的来源

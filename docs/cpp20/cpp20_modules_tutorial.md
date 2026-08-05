@@ -235,7 +235,7 @@ g++ -std=c++20 -fmodules-ts -x c++-system-header iostream
 g++ -std=c++20 -fmodules-ts -Wall -Wextra header_unit_demo.cpp -o hu
 ```
 
-实测可用（见 [`modules_demo/header_unit_demo.cpp`](./modules_demo/header_unit_demo.cpp.html)）。
+实测可用（见 [`modules_demo/header_unit_demo.cpp`](./modules_demo/header_unit_demo.cpp/)）。
 
 头文件单元和命名模块的**关键差别**：
 

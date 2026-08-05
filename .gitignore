@@ -1,5 +1,7 @@
 # MkDocs 构建产物
 /site/
+# hooks/cpp_viewer.py 在构建时从 .cpp 生成的源码浏览页
+docs/**/*.cpp.md
 .cache/
 output
 .screenshots

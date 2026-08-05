@@ -1,7 +1,7 @@
 # C++14 字面量与聚合初始化：0b、数字分位符、标准 UDL、NSDMI 聚合、[[deprecated]]
 
 > 这一篇里的五个特性都不难，但每一个都在补 C++11 的一个具体窟窿。其中「聚合类成员初始化」的影响最大——它让「带默认值的配置结构体」终于不用写构造函数了。
-> 配套代码：[`cpp14_literals_and_init_demo.cpp`](./cpp14_literals_and_init_demo.cpp.html)（已用 `g++ 13.3 -std=c++14 -Wall -Wextra -pthread` 验证通过，零警告）
+> 配套代码：[`cpp14_literals_and_init_demo.cpp`](./cpp14_literals_and_init_demo.cpp/)（已用 `g++ 13.3 -std=c++14 -Wall -Wextra -pthread` 验证通过，零警告）
 
 ## 目录
 
@@ -483,7 +483,7 @@ g++ -Wno-deprecated-declarations ...              # 过渡期：临时关掉（�
 
 ## 7. 代码示例
 
-配套文件 [`cpp14_literals_and_init_demo.cpp`](./cpp14_literals_and_init_demo.cpp.html)：
+配套文件 [`cpp14_literals_and_init_demo.cpp`](./cpp14_literals_and_init_demo.cpp/)：
 
 ```bash
 g++ -std=c++14 -Wall -Wextra -pthread docs/cpp14/cpp14_literals_and_init_demo.cpp -o /tmp/cpp14_lit_demo
@@ -631,7 +631,7 @@ namespace [[deprecated]] old_ns {}                  // 一次覆盖整个命名�
 
 ## 参考
 
-- 本仓库示例：[`cpp14_literals_and_init_demo.cpp`](./cpp14_literals_and_init_demo.cpp.html)
+- 本仓库示例：[`cpp14_literals_and_init_demo.cpp`](./cpp14_literals_and_init_demo.cpp/)
 - 本仓库 C++14 系列：[总览](./cpp14_overview.md) · [泛型 lambda 与类型推导](./cpp14_lambda_and_deduction_tutorial.md) · [放松的 constexpr 与变量模板](./cpp14_constexpr_and_variable_template_tutorial.md) · [标准库新特性](./cpp14_stdlib_tutorial.md)
 - 前置知识：[C++11 统一初始化与类特性](../cpp11/cpp11_init_and_class_tutorial.md) · [用户自定义字面量专题](../misc/user_defined_literals_tutorial.md) · [C++11 标准库新设施（`<chrono>`）](../cpp11/cpp11_stdlib_tutorial.md)
 - cppreference：[Integer literal](https://en.cppreference.com/w/cpp/language/integer_literal) · [Aggregate initialization](https://en.cppreference.com/w/cpp/language/aggregate_initialization) · [`[[deprecated]]`](https://en.cppreference.com/w/cpp/language/attributes/deprecated) · [`operator""s`](https://en.cppreference.com/w/cpp/string/basic_string/operator%22%22s) · [chrono literals](https://en.cppreference.com/w/cpp/chrono/duration)

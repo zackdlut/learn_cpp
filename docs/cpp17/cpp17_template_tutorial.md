@@ -1,7 +1,7 @@
 # C++17 模板与编译期编程：折叠表达式、auto 模板参数、CTAD、if constexpr、constexpr lambda
 
 > 如果说 C++17 有"重要"的新特性，那基本都集中在这一篇里。`if constexpr` 一个人就干掉了模板元编程里 80% 的 SFINAE 和 tag dispatch 样板代码；折叠表达式把递归展开变参包的套路变成了一行。
-> 配套代码：[`cpp17_template_demo.cpp`](./cpp17_template_demo.cpp.html)（已用 `g++ 13.3 -std=c++17 -Wall -Wextra` 验证通过，零警告）
+> 配套代码：[`cpp17_template_demo.cpp`](./cpp17_template_demo.cpp/)（已用 `g++ 13.3 -std=c++17 -Wall -Wextra` 验证通过，零警告）
 
 ## 目录
 
@@ -501,7 +501,7 @@ auto make_safe_callback() const {
 
 ## 7. 代码示例
 
-完整可运行代码：[`cpp17_template_demo.cpp`](./cpp17_template_demo.cpp.html)
+完整可运行代码：[`cpp17_template_demo.cpp`](./cpp17_template_demo.cpp/)
 
 ```bash
 g++ -std=c++17 -Wall -Wextra docs/cpp17/cpp17_template_demo.cpp -o /tmp/cpp17_template_demo

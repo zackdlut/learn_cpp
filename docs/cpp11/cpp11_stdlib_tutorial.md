@@ -1,7 +1,7 @@
 # C++11 标准库新设施
 
 > 从「资源管理为什么要交给类型系统」讲起，覆盖智能指针、新容器、tuple、chrono、random、regex 的原理与实战。
-> 配套代码：[`cpp11_stdlib_demo.cpp`](./cpp11_stdlib_demo.cpp.html)（已用 `g++ 13.3 -std=c++11 -Wall -Wextra` 验证通过，零警告）
+> 配套代码：[`cpp11_stdlib_demo.cpp`](./cpp11_stdlib_demo.cpp/)（已用 `g++ 13.3 -std=c++11 -Wall -Wextra` 验证通过，零警告）
 
 ## 目录
 
@@ -2353,7 +2353,7 @@ valgrind --leak-check=full ./prog                # 循环引用泄漏的确认
 
 ## 参考
 
-- 本仓库示例：[`cpp11_stdlib_demo.cpp`](./cpp11_stdlib_demo.cpp.html)
+- 本仓库示例：[`cpp11_stdlib_demo.cpp`](./cpp11_stdlib_demo.cpp/)
 - cppreference：[Smart pointers](https://en.cppreference.com/w/cpp/memory) · [Containers](https://en.cppreference.com/w/cpp/container) · [std::tuple](https://en.cppreference.com/w/cpp/utility/tuple) · [Date and time](https://en.cppreference.com/w/cpp/chrono) · [Pseudo-random number generation](https://en.cppreference.com/w/cpp/numeric/random) · [Regular expressions](https://en.cppreference.com/w/cpp/regex)
 - 相关教程（本仓库）：
   - [C++11 总览](./cpp11_overview.md)

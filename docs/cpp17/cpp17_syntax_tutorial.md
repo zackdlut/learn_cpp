@@ -1,7 +1,7 @@
 # C++17 语法简化：结构化绑定、带初始值的 if/switch、inline 变量、新属性
 
 > 这一篇里的特性没有一个会改变程序的运行结果，但它们改变的是**每天敲代码的手感**。结构化绑定和带初始值的 `if` 是 C++17 里回头率最高的两个特性——写过之后基本回不去了。
-> 配套代码：[`cpp17_syntax_demo.cpp`](./cpp17_syntax_demo.cpp.html)（已用 `g++ 13.3 -std=c++17 -Wall -Wextra` 验证通过，零警告）
+> 配套代码：[`cpp17_syntax_demo.cpp`](./cpp17_syntax_demo.cpp/)（已用 `g++ 13.3 -std=c++17 -Wall -Wextra` 验证通过，零警告）
 
 ## 目录
 
@@ -490,7 +490,7 @@ creature.act(1);    // "swim"
 
 ## 7. 代码示例
 
-完整可运行代码：[`cpp17_syntax_demo.cpp`](./cpp17_syntax_demo.cpp.html)
+完整可运行代码：[`cpp17_syntax_demo.cpp`](./cpp17_syntax_demo.cpp/)
 
 ```bash
 g++ -std=c++17 -Wall -Wextra docs/cpp17/cpp17_syntax_demo.cpp -o /tmp/cpp17_syntax_demo

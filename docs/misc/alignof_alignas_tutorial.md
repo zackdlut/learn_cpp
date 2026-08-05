@@ -1,7 +1,7 @@
 # C++ 内存对齐：alignof 与 alignas 教程
 
 > 从 CPU 为什么在意地址讲起，覆盖对齐原理、完整语法、可运行示例与工程常用套路。
-> 配套代码：[`alignment_demo.cpp`](./alignment_demo.cpp.html)（已用 `g++ 13.3 -std=c++20 -O2 -Wall -Wextra -pthread` 验证通过，零警告）
+> 配套代码：[`alignment_demo.cpp`](./alignment_demo.cpp/)（已用 `g++ 13.3 -std=c++20 -O2 -Wall -Wextra -pthread` 验证通过，零警告）
 
 ## 目录
 
@@ -217,7 +217,7 @@ static_assert(sizeof(CacheLineAligned) == 64);   // 不是 4！
 
 ## 4. 代码示例
 
-完整可运行代码见 [`alignment_demo.cpp`](./alignment_demo.cpp.html)：
+完整可运行代码见 [`alignment_demo.cpp`](./alignment_demo.cpp/)：
 
 ```bash
 cd docs
@@ -598,6 +598,6 @@ g++ -mavx / -mavx512f ...         # SIMD，注意配套的对齐要求
 
 ## 参考
 
-- 本仓库示例：[`alignment_demo.cpp`](./alignment_demo.cpp.html)
+- 本仓库示例：[`alignment_demo.cpp`](./alignment_demo.cpp/)
 - cppreference：[alignof](https://en.cppreference.com/w/cpp/language/alignof) / [alignas](https://en.cppreference.com/w/cpp/language/alignas)
 - 相关教程：[用户自定义字面量](./user_defined_literals_tutorial.md) · [Lambda 表达式](./lambda_tutorial.md)

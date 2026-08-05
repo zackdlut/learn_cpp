@@ -1,7 +1,7 @@
 # C++17 词汇类型：string_view、optional、variant、any
 
 > "词汇类型（vocabulary type）"指的是那些应该出现在**接口签名**里、让不同库之间能互相说话的通用类型。C++17 一口气补齐了四个长期只能靠 Boost 或自己造轮子的空缺，它们改变的是你**设计函数签名**的方式。
-> 配套代码：[`cpp17_vocabulary_types_demo.cpp`](./cpp17_vocabulary_types_demo.cpp.html)（已用 `g++ 13.3 -std=c++17 -Wall -Wextra` 验证通过，零警告；内含全局 `operator new` 计数器，堆分配次数是实测值）
+> 配套代码：[`cpp17_vocabulary_types_demo.cpp`](./cpp17_vocabulary_types_demo.cpp/)（已用 `g++ 13.3 -std=c++17 -Wall -Wextra` 验证通过，零警告；内含全局 `operator new` 计数器，堆分配次数是实测值）
 
 ## 目录
 
@@ -446,7 +446,7 @@ else if (const auto* b = std::any_cast<bool>(&raw))        { ... }
 
 ## 7. 代码示例
 
-完整可运行代码：[`cpp17_vocabulary_types_demo.cpp`](./cpp17_vocabulary_types_demo.cpp.html)
+完整可运行代码：[`cpp17_vocabulary_types_demo.cpp`](./cpp17_vocabulary_types_demo.cpp/)
 
 ```bash
 g++ -std=c++17 -Wall -Wextra docs/cpp17/cpp17_vocabulary_types_demo.cpp -o /tmp/cpp17_vocab

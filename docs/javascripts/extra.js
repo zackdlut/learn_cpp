@@ -65,10 +65,21 @@
     });
   }
 
+  /* 源码浏览页是独立静态资源，不能被即时导航当作 SPA 页面抓取。 */
+  function markCppSourceLinks() {
+    document.querySelectorAll(
+      '.md-typeset a[href$=".cpp"], .md-typeset a[download]'
+    ).forEach((link) => {
+      link.setAttribute("target", "_blank");
+      link.setAttribute("rel", "noopener");
+    });
+  }
+
   function enhance() {
     mountProgressBar();
     mountBreadcrumb();
     markExternalLinks();
+    markCppSourceLinks();
   }
 
   if (window.document$ && typeof window.document$.subscribe === "function") {

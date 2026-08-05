@@ -1,7 +1,7 @@
 # C++11 移动语义与右值引用
 
 > 从「值类别到底是什么」讲起，把移动语义、完美转发、五法则一次讲透。
-> 配套代码：[`cpp11_move_semantics_demo.cpp`](./cpp11_move_semantics_demo.cpp.html)（已用 `g++ 13.3 -std=c++11 -Wall -Wextra` 验证通过，零警告）
+> 配套代码：[`cpp11_move_semantics_demo.cpp`](./cpp11_move_semantics_demo.cpp/)（已用 `g++ 13.3 -std=c++11 -Wall -Wextra` 验证通过，零警告）
 
 ## 目录
 
@@ -1567,7 +1567,7 @@ clang-tidy --checks='bugprone-use-after-move,performance-move-const-arg,performa
 
 ## 参考
 
-- 本仓库示例：[`cpp11_move_semantics_demo.cpp`](./cpp11_move_semantics_demo.cpp.html)
+- 本仓库示例：[`cpp11_move_semantics_demo.cpp`](./cpp11_move_semantics_demo.cpp/)
 - cppreference：[Value categories](https://en.cppreference.com/w/cpp/language/value_category) · [Move constructors](https://en.cppreference.com/w/cpp/language/move_constructor) · [std::move](https://en.cppreference.com/w/cpp/utility/move) · [std::forward](https://en.cppreference.com/w/cpp/utility/forward) · [Copy elision](https://en.cppreference.com/w/cpp/language/copy_elision)
 - 提案：[N1377 Move Semantics（Hinnant/Kozicki/Dimov）](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2002/n1377.htm) · [N2027 A Brief Introduction to Rvalue References](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2006/n2027.html) · [N3656 make_unique](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3656.htm)
 - 书目：《Effective Modern C++》Item 23–30（移动语义与完美转发）；《C++ Templates 2nd》Ch. 6, 15.6

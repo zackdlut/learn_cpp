@@ -1,7 +1,7 @@
 # C++ 用户自定义字面量（User-Defined Literals）教程
 
 > 从编译器如何解析 `1_km` 讲起，覆盖原理、完整语法、可运行示例与工程常用套路。
-> 配套代码：[`udl_demo.cpp`](./udl_demo.cpp.html)（已用 `g++ 13.3 -std=c++20 -Wall -Wextra` 验证通过）
+> 配套代码：[`udl_demo.cpp`](./udl_demo.cpp/)（已用 `g++ 13.3 -std=c++20 -Wall -Wextra` 验证通过）
 
 ## 目录
 
@@ -219,7 +219,7 @@ constexpr auto operator""_fixed();   // "abc"_fixed → S = FixedString{"abc"}
 
 ## 4. 代码示例
 
-完整可运行代码见 [`udl_demo.cpp`](./udl_demo.cpp.html)：
+完整可运行代码见 [`udl_demo.cpp`](./udl_demo.cpp/)：
 
 ```bash
 cd docs
@@ -583,5 +583,5 @@ g++ -std=c++20 ...   # consteval、char8_t、字符串类型模板参数
 
 ## 参考
 
-- 本仓库示例：[`udl_demo.cpp`](./udl_demo.cpp.html)、[`cpp20/literal_test.cpp`](https://github.com/zackdlut/learn_cpp/blob/main/cpp20/literal_test.cpp)
+- 本仓库示例：[`udl_demo.cpp`](./udl_demo.cpp/)、[`cpp20/literal_test.cpp`](https://github.com/zackdlut/learn_cpp/blob/main/cpp20/literal_test.cpp)
 - cppreference：[User-defined literals](https://en.cppreference.com/w/cpp/language/user_literal)

@@ -1,7 +1,7 @@
 # C++20 核心语言特性：指定初始化、`<=>`、constexpr 三兄弟与新属性
 
 > 这一篇收的是四大特性之外的语言改动。它们单个看都不大，但合起来显著改变了日常写法：`<=>` 一行代替六个比较运算符，`consteval` / `constinit` 补齐了编译期计算的语义空缺，`[[no_unique_address]]` 让"空成员不占空间"从模板技巧变成一个属性。
-> 配套代码：[`cpp20_core_language_demo.cpp`](./cpp20_core_language_demo.cpp.html)（已用 `g++ 13.3 -std=c++20 -Wall -Wextra` 验证通过，零警告）
+> 配套代码：[`cpp20_core_language_demo.cpp`](./cpp20_core_language_demo.cpp/)（已用 `g++ 13.3 -std=c++20 -Wall -Wextra` 验证通过，零警告）
 
 ## 目录
 
@@ -561,7 +561,7 @@ struct Flags {
 
 ## 9. 代码示例
 
-完整可运行代码见 [`cpp20_core_language_demo.cpp`](./cpp20_core_language_demo.cpp.html)：
+完整可运行代码见 [`cpp20_core_language_demo.cpp`](./cpp20_core_language_demo.cpp/)：
 
 ```bash
 g++ -std=c++20 -Wall -Wextra cpp20_core_language_demo.cpp -o demo && ./demo

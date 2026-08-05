@@ -149,6 +149,7 @@ validation:
 exclude_docs: |
   **/gcm.cache/
   _tmp*
+  **/*.cpp
 
 nav:
   - 首页: index.md

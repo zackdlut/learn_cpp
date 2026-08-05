@@ -1,7 +1,7 @@
 # C++11 类型推导与语法简化：auto、decltype、范围 for
 
 > 从「编译器如何推导类型」讲起，覆盖原理、规则表、可运行示例、工程套路与踩坑清单。
-> 配套代码：[`cpp11_type_deduction_demo.cpp`](./cpp11_type_deduction_demo.cpp.html)（已用 `g++ 13.3 -std=c++11 -Wall -Wextra` 验证通过，零警告）
+> 配套代码：[`cpp11_type_deduction_demo.cpp`](./cpp11_type_deduction_demo.cpp/)（已用 `g++ 13.3 -std=c++11 -Wall -Wextra` 验证通过，零警告）
 
 ## 目录
 
@@ -984,7 +984,7 @@ C++11（N1757）规定：解析模板实参列表时，遇到 `>>` 优先把第�
 
 ## 11. 代码示例
 
-配套文件 [`cpp11_type_deduction_demo.cpp`](./cpp11_type_deduction_demo.cpp.html)：
+配套文件 [`cpp11_type_deduction_demo.cpp`](./cpp11_type_deduction_demo.cpp/)：
 
 ```bash
 g++ -std=c++11 -Wall -Wextra docs/cpp11_type_deduction_demo.cpp -o /tmp/cpp11_td_demo
@@ -1121,7 +1121,7 @@ g++ -std=c++11 -Wall -Wextra ...        # 基础
 
 ## 参考
 
-- 本仓库示例：[`cpp11_type_deduction_demo.cpp`](./cpp11_type_deduction_demo.cpp.html)
+- 本仓库示例：[`cpp11_type_deduction_demo.cpp`](./cpp11_type_deduction_demo.cpp/)
 - 本仓库 C++11 系列：[总览](./cpp11_overview.md) · [统一初始化与类特性](./cpp11_init_and_class_tutorial.md) · [移动语义](./cpp11_move_semantics_tutorial.md) · [constexpr 与变参模板](./cpp11_constexpr_template_tutorial.md) · [并发](./cpp11_concurrency_tutorial.md) · [标准库](./cpp11_stdlib_tutorial.md)
 - 相关专题：[Lambda 表达式](../misc/lambda_tutorial.md) · [用户自定义字面量](../misc/user_defined_literals_tutorial.md) · [内存对齐 alignof / alignas](../misc/alignof_alignas_tutorial.md)
 - cppreference：[`auto`](https://en.cppreference.com/w/cpp/language/auto) · [`decltype`](https://en.cppreference.com/w/cpp/language/decltype) · [Range-based for](https://en.cppreference.com/w/cpp/language/range-for) · [`nullptr`](https://en.cppreference.com/w/cpp/language/nullptr) · [Type alias](https://en.cppreference.com/w/cpp/language/type_alias) · [String literal](https://en.cppreference.com/w/cpp/language/string_literal) · [Attributes](https://en.cppreference.com/w/cpp/language/attributes)

@@ -1,7 +1,7 @@
 # C++14 泛型 lambda 与类型推导：auto 参数、初始化捕获、返回类型推导、decltype(auto)
 
 > C++14 在类型推导上做的四件事，本质是同一件事：**把 C++11 里「编译器明明能算出来、却必须由人写出来」的类型补齐**。
-> 配套代码：[`cpp14_lambda_and_deduction_demo.cpp`](./cpp14_lambda_and_deduction_demo.cpp.html)（已用 `g++ 13.3 -std=c++14 -Wall -Wextra` 验证通过，零警告）
+> 配套代码：[`cpp14_lambda_and_deduction_demo.cpp`](./cpp14_lambda_and_deduction_demo.cpp/)（已用 `g++ 13.3 -std=c++14 -Wall -Wextra` 验证通过，零警告）
 
 ## 目录
 
@@ -597,7 +597,7 @@ public:
 
 ## 7. 代码示例
 
-配套文件 [`cpp14_lambda_and_deduction_demo.cpp`](./cpp14_lambda_and_deduction_demo.cpp.html)：
+配套文件 [`cpp14_lambda_and_deduction_demo.cpp`](./cpp14_lambda_and_deduction_demo.cpp/)：
 
 ```bash
 g++ -std=c++14 -Wall -Wextra docs/cpp14/cpp14_lambda_and_deduction_demo.cpp -o /tmp/cpp14_ld_demo
@@ -728,7 +728,7 @@ g++ -std=c++14 -Wall -Wextra ...       # 基础组合
 
 ## 参考
 
-- 本仓库示例：[`cpp14_lambda_and_deduction_demo.cpp`](./cpp14_lambda_and_deduction_demo.cpp.html)
+- 本仓库示例：[`cpp14_lambda_and_deduction_demo.cpp`](./cpp14_lambda_and_deduction_demo.cpp/)
 - 本仓库 C++14 系列：[总览](./cpp14_overview.md) · [放松的 constexpr 与变量模板](./cpp14_constexpr_and_variable_template_tutorial.md) · [字面量与聚合初始化](./cpp14_literals_and_init_tutorial.md) · [标准库新特性](./cpp14_stdlib_tutorial.md)
 - 前置知识：[C++11 类型推导与语法简化](../cpp11/cpp11_type_deduction_tutorial.md) · [C++11 移动语义与右值引用](../cpp11/cpp11_move_semantics_tutorial.md) · [Lambda 表达式专题](../misc/lambda_tutorial.md)
 - cppreference：[Lambda expression](https://en.cppreference.com/w/cpp/language/lambda) · [`auto`](https://en.cppreference.com/w/cpp/language/auto) · [`decltype`](https://en.cppreference.com/w/cpp/language/decltype) · [Function declaration · 返回类型推导](https://en.cppreference.com/w/cpp/language/function)

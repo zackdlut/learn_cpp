@@ -1,7 +1,7 @@
 # C++20 协程（Coroutines）：可暂停的函数
 
 > 协程是 "The Big Four" 里**最强大也最难上手**的一个。难点不在于概念——"函数可以暂停、之后再从原地继续"很好理解——而在于 C++20 只交付了**语言机制**，没有交付任何可用的类型。`std::generator` 要等到 C++23，`task` 至今仍在标准之外。所以想用协程，第一步是自己实现 `promise_type`。
-> 配套代码：[`cpp20_coroutines_demo.cpp`](./cpp20_coroutines_demo.cpp.html)（已用 `g++ 13.3 -std=c++20 -Wall -Wextra` 验证通过，零警告；并通过 AddressSanitizer + UndefinedBehaviorSanitizer，无泄漏）
+> 配套代码：[`cpp20_coroutines_demo.cpp`](./cpp20_coroutines_demo.cpp/)（已用 `g++ 13.3 -std=c++20 -Wall -Wextra` 验证通过，零警告；并通过 AddressSanitizer + UndefinedBehaviorSanitizer，无泄漏）
 
 ## 目录
 
@@ -582,7 +582,7 @@ Task<void> handshake() {
 
 ## 11. 代码示例
 
-完整可运行代码见 [`cpp20_coroutines_demo.cpp`](./cpp20_coroutines_demo.cpp.html)：
+完整可运行代码见 [`cpp20_coroutines_demo.cpp`](./cpp20_coroutines_demo.cpp/)：
 
 ```bash
 g++ -std=c++20 -Wall -Wextra cpp20_coroutines_demo.cpp -o demo && ./demo
