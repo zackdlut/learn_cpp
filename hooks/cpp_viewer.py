@@ -15,6 +15,13 @@ def _is_demo_cpp(path: Path) -> bool:
     return path.suffix == ".cpp" and "gcm.cache" not in parts
 
 
+def _fence_safe(source: str) -> str:
+    """Avoid breaking the outer ```cpp fence if the source contains ```."""
+    if "```" not in source:
+        return source
+    return source.replace("```", "``\u200b`")
+
+
 def on_pre_build(config, **kwargs) -> None:
     docs_dir = Path(config["docs_dir"])
     repo_url = (config.get("repo_url") or "").rstrip("/")
@@ -34,6 +41,7 @@ def on_pre_build(config, **kwargs) -> None:
             if repo_url
             else cpp_path.name
         )
+        source = _fence_safe(cpp_path.read_text(encoding="utf-8"))
 
         md_path.write_text(
             f"""---
@@ -45,7 +53,7 @@ title: {cpp_path.name}
 [在 GitHub 查看原始 `.cpp`]({download_url}){{: target=_blank rel=noopener }}
 
 ```cpp
---8<-- "{rel}"
+{source.rstrip()}
 ```
 """,
             encoding="utf-8",
