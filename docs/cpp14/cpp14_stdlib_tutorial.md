@@ -1,7 +1,7 @@
 # C++14 标准库新特性：make_unique、_t 别名、异构查找、shared_timed_mutex
 
 > C++14 的标准库改动几乎全是「C++11 忘了的东西」。其中三条有实测得出的硬收益：异构查找省掉临时对象、`make_shared` 省一次堆分配、读写锁让并发读真正并行。
-> 配套代码：[`cpp14_stdlib_demo.cpp`](./cpp14_stdlib_demo.cpp)（已用 `g++ 13.3 -std=c++14 -Wall -Wextra -pthread` 验证通过，零警告）
+> 配套代码：[`cpp14_stdlib_demo.cpp`](./cpp14_stdlib_demo.cpp.html)（已用 `g++ 13.3 -std=c++14 -Wall -Wextra -pthread` 验证通过，零警告）
 
 ## 目录
 
@@ -657,7 +657,7 @@ std::accumulate(std::cbegin(raw), std::cend(raw), 0);   // 15；成员函数写�
 
 ## 9. 代码示例
 
-配套文件 [`cpp14_stdlib_demo.cpp`](./cpp14_stdlib_demo.cpp)：
+配套文件 [`cpp14_stdlib_demo.cpp`](./cpp14_stdlib_demo.cpp.html)：
 
 ```bash
 g++ -std=c++14 -Wall -Wextra -pthread docs/cpp14/cpp14_stdlib_demo.cpp -o /tmp/cpp14_std_demo
@@ -832,7 +832,7 @@ g++ -std=c++14 -Wall -Wextra -pthread ...        # 用到 <thread>/<shared_mutex
 
 ## 参考
 
-- 本仓库示例：[`cpp14_stdlib_demo.cpp`](./cpp14_stdlib_demo.cpp)
+- 本仓库示例：[`cpp14_stdlib_demo.cpp`](./cpp14_stdlib_demo.cpp.html)
 - 本仓库 C++14 系列：[总览](./cpp14_overview.md) · [泛型 lambda 与类型推导](./cpp14_lambda_and_deduction_tutorial.md) · [放松的 constexpr 与变量模板](./cpp14_constexpr_and_variable_template_tutorial.md) · [字面量与聚合初始化](./cpp14_literals_and_init_tutorial.md)
 - 前置知识：[C++11 标准库新设施](../cpp11/cpp11_stdlib_tutorial.md) · [C++11 内存模型与并发](../cpp11/cpp11_concurrency_tutorial.md) · [C++11 编译期计算与变参模板](../cpp11/cpp11_constexpr_template_tutorial.md)
 - cppreference：[`make_unique`](https://en.cppreference.com/w/cpp/memory/unique_ptr/make_unique) · [`shared_timed_mutex`](https://en.cppreference.com/w/cpp/thread/shared_timed_mutex) · [`shared_lock`](https://en.cppreference.com/w/cpp/thread/shared_lock) · [`integer_sequence`](https://en.cppreference.com/w/cpp/utility/integer_sequence) · [`std::less<void>`](https://en.cppreference.com/w/cpp/utility/functional/less_void) · [`exchange`](https://en.cppreference.com/w/cpp/utility/exchange) · [`quoted`](https://en.cppreference.com/w/cpp/io/manip/quoted)

@@ -1,7 +1,7 @@
 # C++17 std::filesystem：跨平台的文件系统操作
 
 > `std::filesystem` 是 C++17 体量最大的一个库特性。它源自 Boost.Filesystem，把"遍历目录、查文件大小、复制删除"这类每个项目都要写一遍的平台相关代码，收进了标准库。
-> 配套代码：[`cpp17_filesystem_demo.cpp`](./cpp17_filesystem_demo.cpp)（已用 `g++ 13.3 -std=c++17 -Wall -Wextra` 验证通过，零警告；示例在系统临时目录下建沙盒，结束时自动清理）
+> 配套代码：[`cpp17_filesystem_demo.cpp`](./cpp17_filesystem_demo.cpp.html)（已用 `g++ 13.3 -std=c++17 -Wall -Wextra` 验证通过，零警告；示例在系统临时目录下建沙盒，结束时自动清理）
 
 ## 目录
 
@@ -433,7 +433,7 @@ int main() {
 
 ## 12. 代码示例
 
-完整可运行代码：[`cpp17_filesystem_demo.cpp`](./cpp17_filesystem_demo.cpp)
+完整可运行代码：[`cpp17_filesystem_demo.cpp`](./cpp17_filesystem_demo.cpp.html)
 
 ```bash
 g++ -std=c++17 -Wall -Wextra docs/cpp17/cpp17_filesystem_demo.cpp -o /tmp/cpp17_fs_demo

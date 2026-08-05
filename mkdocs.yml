@@ -91,6 +91,9 @@ extra:
 
 copyright: 内容与实测数据均在 g++ 13.3 / Linux 上验证 · CC BY 4.0
 
+hooks:
+  - hooks/cpp_viewer.py
+
 plugins:
   - search:
       lang:

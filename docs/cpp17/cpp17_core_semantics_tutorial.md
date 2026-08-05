@@ -1,7 +1,7 @@
 # C++17 核心语义变化：保证拷贝省略、求值顺序、超对齐 new、std::byte
 
 > 这一篇的特性有个共同点：**你不改一行代码，行为就变了**。它们修的是语言底层长期存在的漏洞——某些"编译器应该做但标准没要求"的事，现在成了强制要求；某些"写起来很自然但其实是未定义行为"的表达式，现在有了确定含义。
-> 配套代码：[`cpp17_core_semantics_demo.cpp`](./cpp17_core_semantics_demo.cpp)（已用 `g++ 13.3 -std=c++17 -Wall -Wextra` 验证通过，零警告）
+> 配套代码：[`cpp17_core_semantics_demo.cpp`](./cpp17_core_semantics_demo.cpp.html)（已用 `g++ 13.3 -std=c++17 -Wall -Wextra` 验证通过，零警告）
 
 ## 目录
 
@@ -473,7 +473,7 @@ void (*p2)() noexcept = &plain;   // ❌ 反过来不行
 
 ## 8. 代码示例
 
-完整可运行代码：[`cpp17_core_semantics_demo.cpp`](./cpp17_core_semantics_demo.cpp)
+完整可运行代码：[`cpp17_core_semantics_demo.cpp`](./cpp17_core_semantics_demo.cpp.html)
 
 ```bash
 g++ -std=c++17 -Wall -Wextra docs/cpp17/cpp17_core_semantics_demo.cpp -o /tmp/cpp17_core_semantics_demo

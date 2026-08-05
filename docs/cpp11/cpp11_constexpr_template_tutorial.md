@@ -1,7 +1,7 @@
 # C++11 编译期计算与变参模板：constexpr、noexcept、参数包、类型特征
 
 > 从「代码在编译期还是运行期执行」讲起，覆盖 constexpr、noexcept、变参模板与类型特征的原理与实战。
-> 配套代码：[`cpp11_constexpr_template_demo.cpp`](./cpp11_constexpr_template_demo.cpp)（已用 `g++ 13.3 -std=c++11 -Wall -Wextra` 验证通过，零警告）
+> 配套代码：[`cpp11_constexpr_template_demo.cpp`](./cpp11_constexpr_template_demo.cpp.html)（已用 `g++ 13.3 -std=c++11 -Wall -Wextra` 验证通过，零警告）
 
 ## 目录
 
@@ -1580,7 +1580,7 @@ template struct Registry<int>;          // 显式实例化定义：在这里实�
 
 ## 9. 代码示例
 
-配套文件 [`cpp11_constexpr_template_demo.cpp`](./cpp11_constexpr_template_demo.cpp) 有 9 组可运行示例：
+配套文件 [`cpp11_constexpr_template_demo.cpp`](./cpp11_constexpr_template_demo.cpp.html) 有 9 组可运行示例：
 
 ```bash
 g++ -std=c++11 -Wall -Wextra cpp11_constexpr_template_demo.cpp -o /tmp/cpp11_ct_demo && /tmp/cpp11_ct_demo
@@ -1756,7 +1756,7 @@ g++ -fdump-lang-raw ...                    # 转储编译器内部表示
 
 ## 参考
 
-- 本仓库示例：[`cpp11_constexpr_template_demo.cpp`](./cpp11_constexpr_template_demo.cpp)
+- 本仓库示例：[`cpp11_constexpr_template_demo.cpp`](./cpp11_constexpr_template_demo.cpp.html)
 - cppreference：[constexpr](https://en.cppreference.com/w/cpp/language/constexpr) · [noexcept 说明符](https://en.cppreference.com/w/cpp/language/noexcept_spec) · [参数包](https://en.cppreference.com/w/cpp/language/parameter_pack) · [SFINAE](https://en.cppreference.com/w/cpp/language/sfinae) · [`<type_traits>`](https://en.cppreference.com/w/cpp/header/type_traits)
 - 本仓库 C++11 系列：[总览](./cpp11_overview.md) · [类型推导](./cpp11_type_deduction_tutorial.md) · [初始化与类特性](./cpp11_init_and_class_tutorial.md) · [移动语义](./cpp11_move_semantics_tutorial.md) · [并发](./cpp11_concurrency_tutorial.md) · [标准库](./cpp11_stdlib_tutorial.md)
 - 相关教程：[Lambda 表达式](../misc/lambda_tutorial.md) · [用户自定义字面量](../misc/user_defined_literals_tutorial.md) · [内存对齐 alignof / alignas](../misc/alignof_alignas_tutorial.md)

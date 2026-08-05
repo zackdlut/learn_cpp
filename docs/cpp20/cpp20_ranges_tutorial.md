@@ -1,7 +1,7 @@
 # C++20 范围库（Ranges）：视图、管道与惰性求值
 
 > 范围库做了两件事：一是让算法**直接吃容器**而不是迭代器对，二是引入**视图**这种"惰性、不拥有数据、O(1) 拷贝"的适配器，用 `|` 串成数据处理管道。第一件事是便利，第二件事是范式转变。
-> 配套代码：[`cpp20_ranges_demo.cpp`](./cpp20_ranges_demo.cpp)（已用 `g++ 13.3 -std=c++20 -Wall -Wextra` 验证通过，零警告）
+> 配套代码：[`cpp20_ranges_demo.cpp`](./cpp20_ranges_demo.cpp.html)（已用 `g++ 13.3 -std=c++20 -Wall -Wextra` 验证通过，零警告）
 
 ## 目录
 
@@ -425,7 +425,7 @@ auto salaries = staff | views::transform(&Employee::salary);
 
 ## 10. 代码示例
 
-完整可运行代码见 [`cpp20_ranges_demo.cpp`](./cpp20_ranges_demo.cpp)：
+完整可运行代码见 [`cpp20_ranges_demo.cpp`](./cpp20_ranges_demo.cpp.html)：
 
 ```bash
 g++ -std=c++20 -Wall -Wextra cpp20_ranges_demo.cpp -o demo && ./demo

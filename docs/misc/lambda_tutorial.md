@@ -1,7 +1,7 @@
 # C++ Lambda 表达式教程
 
 > 从「编译器到底生成了什么」讲起，覆盖完整语法、捕获语义、可运行示例、工程套路与踩坑清单。
-> 配套代码：[`lambda_demo.cpp`](./lambda_demo.cpp)（已用 `g++ 13.3 -std=c++20 -Wall -Wextra` 验证通过，零警告）
+> 配套代码：[`lambda_demo.cpp`](./lambda_demo.cpp.html)（已用 `g++ 13.3 -std=c++20 -Wall -Wextra` 验证通过，零警告）
 
 ## 目录
 
@@ -406,7 +406,7 @@ warning: capture of variable 'g' with non-automatic storage duration
 
 ## 5. 代码示例
 
-配套文件 [`lambda_demo.cpp`](./lambda_demo.cpp) 有 11 组可运行示例：
+配套文件 [`lambda_demo.cpp`](./lambda_demo.cpp.html) 有 11 组可运行示例：
 
 ```bash
 g++ -std=c++20 -Wall -Wextra lambda_demo.cpp -o lambda_demo && ./lambda_demo
@@ -843,6 +843,6 @@ g++ -Wdangling-reference ...            # GCC 13+，部分悬垂引用的静态�
 
 ## 参考
 
-- 本仓库示例：[`lambda_demo.cpp`](./lambda_demo.cpp)
+- 本仓库示例：[`lambda_demo.cpp`](./lambda_demo.cpp.html)
 - cppreference：[Lambda expressions](https://en.cppreference.com/w/cpp/language/lambda)
 - 相关教程：[内存对齐 alignof / alignas](./alignof_alignas_tutorial.md) · [用户自定义字面量](./user_defined_literals_tutorial.md)

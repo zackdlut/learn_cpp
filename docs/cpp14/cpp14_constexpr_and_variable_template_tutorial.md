@@ -1,7 +1,7 @@
 # C++14 放松的 constexpr 与变量模板
 
 > C++11 的 `constexpr` 函数只能写一条 `return`，把编译期计算逼成了递归 + 三目的「函数式方言」。C++14 把它变回普通 C++，代价只是几行标准文本，收益是编译期计算从「炫技」变成「日常工具」。
-> 配套代码：[`cpp14_constexpr_and_variable_template_demo.cpp`](./cpp14_constexpr_and_variable_template_demo.cpp)（已用 `g++ 13.3 -std=c++14 -Wall -Wextra` 验证通过，零警告）
+> 配套代码：[`cpp14_constexpr_and_variable_template_demo.cpp`](./cpp14_constexpr_and_variable_template_demo.cpp.html)（已用 `g++ 13.3 -std=c++14 -Wall -Wextra` 验证通过，零警告）
 
 ## 目录
 
@@ -468,7 +468,7 @@ Limits::max_ratio<double>;
 
 ## 6. 代码示例
 
-配套文件 [`cpp14_constexpr_and_variable_template_demo.cpp`](./cpp14_constexpr_and_variable_template_demo.cpp)：
+配套文件 [`cpp14_constexpr_and_variable_template_demo.cpp`](./cpp14_constexpr_and_variable_template_demo.cpp.html)：
 
 ```bash
 g++ -std=c++14 -Wall -Wextra docs/cpp14/cpp14_constexpr_and_variable_template_demo.cpp -o /tmp/cpp14_cx_demo
@@ -590,7 +590,7 @@ g++ -std=c++14 -Wall -Wextra ...
 
 ## 参考
 
-- 本仓库示例：[`cpp14_constexpr_and_variable_template_demo.cpp`](./cpp14_constexpr_and_variable_template_demo.cpp)
+- 本仓库示例：[`cpp14_constexpr_and_variable_template_demo.cpp`](./cpp14_constexpr_and_variable_template_demo.cpp.html)
 - 本仓库 C++14 系列：[总览](./cpp14_overview.md) · [泛型 lambda 与类型推导](./cpp14_lambda_and_deduction_tutorial.md) · [字面量与聚合初始化](./cpp14_literals_and_init_tutorial.md) · [标准库新特性](./cpp14_stdlib_tutorial.md)
 - 前置知识：[C++11 编译期计算与变参模板](../cpp11/cpp11_constexpr_template_tutorial.md)
 - cppreference：[`constexpr`](https://en.cppreference.com/w/cpp/language/constexpr) · [Variable template](https://en.cppreference.com/w/cpp/language/variable_template) · [Constant expression](https://en.cppreference.com/w/cpp/language/constant_expression)

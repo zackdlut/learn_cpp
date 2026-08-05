@@ -1,7 +1,7 @@
 # C++20 标准库的其余新特性
 
 > 除了 Big Four 和 `std::format`，C++20 还往标准库里塞了一大批"早该有了"的小工具：`span` 终结了裸指针加长度的二元组，`source_location` 让日志库不再依赖宏，`<bit>` 把编译器内建的位操作标准化，`jthread`/`latch`/`barrier`/`semaphore` 补齐了并发原语的缺口。这些特性单个都不大，但合起来极大地改变了日常代码的写法。
-> 配套代码：[`cpp20_stdlib_demo.cpp`](./cpp20_stdlib_demo.cpp)（已用 `g++ 13.3 -std=c++20 -Wall -Wextra -pthread` 验证通过，零警告；并通过 ASan/UBSan 检查）
+> 配套代码：[`cpp20_stdlib_demo.cpp`](./cpp20_stdlib_demo.cpp.html)（已用 `g++ 13.3 -std=c++20 -Wall -Wextra -pthread` 验证通过，零警告；并通过 ASan/UBSan 检查）
 
 ## 目录
 
@@ -710,7 +710,7 @@ static_assert(sorted[0] == 1 && sorted[4] == 5);
 
 ## 11. 代码示例
 
-完整可运行代码见 [`cpp20_stdlib_demo.cpp`](./cpp20_stdlib_demo.cpp)，包含 9 个部分：
+完整可运行代码见 [`cpp20_stdlib_demo.cpp`](./cpp20_stdlib_demo.cpp.html)，包含 9 个部分：
 
 1. `std::span` —— 三种容器共用一个函数、子视图、静态/动态范围的 sizeof 对比
 2. `std::source_location` —— 日志与断言，展示默认实参在调用点求值

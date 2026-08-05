@@ -1,7 +1,7 @@
 # C++20 std::format 与日历时区
 
 > 这两个特性都在填 C++ 的老坑。`std::format` 终于给了一个"既像 printf 那样简洁、又像 iostream 那样类型安全"的格式化方案，还带编译期格式串检查。chrono 的日历与时区扩展则让 C++ 第一次能在标准之内处理"2026 年 7 月最后一个星期五是几号"和"北京时间 15:00 是纽约几点"。
-> 配套代码：[`cpp20_format_chrono_demo.cpp`](./cpp20_format_chrono_demo.cpp)（已用 `g++ 13.3 -std=c++20 -Wall -Wextra` 验证通过，零警告）
+> 配套代码：[`cpp20_format_chrono_demo.cpp`](./cpp20_format_chrono_demo.cpp.html)（已用 `g++ 13.3 -std=c++20 -Wall -Wextra` 验证通过，零警告）
 
 ## 目录
 
@@ -523,7 +523,7 @@ std::format("{:<12}{:>6}{:>12.2f}{:>12.2f}\n", name, qty, price, subtotal);
 
 ## 10. 代码示例
 
-完整可运行代码见 [`cpp20_format_chrono_demo.cpp`](./cpp20_format_chrono_demo.cpp)：
+完整可运行代码见 [`cpp20_format_chrono_demo.cpp`](./cpp20_format_chrono_demo.cpp.html)：
 
 ```bash
 g++ -std=c++20 -Wall -Wextra cpp20_format_chrono_demo.cpp -o demo && ./demo

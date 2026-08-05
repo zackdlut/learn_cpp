@@ -1,7 +1,7 @@
 # C++17 标准库其他新特性：并行算法、charconv、invoke、pmr、scoped_lock
 
 > 除了[词汇类型](./cpp17_vocabulary_types_tutorial.md)和[文件系统](./cpp17_filesystem_tutorial.md)，C++17 还往标准库里塞了一大批东西。这一篇覆盖剩下的部分，从"给算法加一个参数就并行"到"终于有了不慢的数字转字符串"。
-> 配套代码：[`cpp17_stdlib_demo.cpp`](./cpp17_stdlib_demo.cpp)（已用 `g++ 13.3 -std=c++17 -Wall -Wextra -pthread` 验证通过，零警告；含全局 `operator new` 计数器和计时器，数据均为实测）
+> 配套代码：[`cpp17_stdlib_demo.cpp`](./cpp17_stdlib_demo.cpp.html)（已用 `g++ 13.3 -std=c++17 -Wall -Wextra -pthread` 验证通过，零警告；含全局 `operator new` 计数器和计时器，数据均为实测）
 
 ## 目录
 
@@ -564,7 +564,7 @@ C++17 也做了清理：
 
 ## 9. 代码示例
 
-完整可运行代码：[`cpp17_stdlib_demo.cpp`](./cpp17_stdlib_demo.cpp)
+完整可运行代码：[`cpp17_stdlib_demo.cpp`](./cpp17_stdlib_demo.cpp.html)
 
 ```bash
 g++ -std=c++17 -Wall -Wextra -pthread docs/cpp17/cpp17_stdlib_demo.cpp -o /tmp/cpp17_stdlib_demo
